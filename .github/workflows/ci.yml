@@ -2,9 +2,9 @@ name: Java CI with Maven (Bai 9)
 
 on:
   push:
-    branches: [ "main", "feature-*" ]
+    branches: [ "master", "feature-*" ]
   pull_request:
-    branches: [ "main" ]
+    branches: [ "master" ]
 
 jobs:
   build:
